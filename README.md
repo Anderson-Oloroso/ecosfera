@@ -62,5 +62,5 @@
 ## Creador
 - **Nombre:** Henrik Anderson Oloroso García (`Anderson-Oloroso`)
 - **GitHub:** [github.com/Anderson-Oloroso](https://github.com/Anderson-Oloroso)
-- **Portafolio:** [anderson-oloroso.github.io/portfolio](https://anderson-oloroso.github.io/portfolio/)
+- **Portafolio:** [devfolio.lotusneo.dev](https://devfolio.lotusneo.dev/)
 - **Fecha:** `2026-11-27`
